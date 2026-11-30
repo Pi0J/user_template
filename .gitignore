@@ -31,3 +31,6 @@ credentials/
 .vscode/
 *.swp
 
+
+# mutmut
+mutants/
